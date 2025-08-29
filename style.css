@@ -13,6 +13,7 @@ body {
 .navbar {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   background-color: #00050d;
   height: 60px;
   width: 100%;
@@ -40,6 +41,14 @@ body {
   font-weight: 500;
 }
 
+.nav-left a:hover {
+  background-color: #ffffff;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+
 .invert {
   filter: invert(1);
   height: 20px;
@@ -48,8 +57,25 @@ body {
 .nav-right {
   display: flex;
   justify-content: center;
-  gap: 40px;
-  padding: 15px 80px;
+  align-items: center;
+  gap: 20px;
+  padding: 0px 40px;
+}
+
+.search i:hover {
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 10px;
+  color: black;
+  transition: ease-in-out 0.6s;
+}
+
+.dropdown:hover {
+  background-color: #ffffff;
+  padding: 10px;
+  color: black;
+  border-radius: 10px;
+  transition: ease-in-out 0.6s;
 }
 
 .dropdown {
@@ -74,16 +100,41 @@ body {
   display: block;
   margin-top: 10px;
   color: #ffffff;
+  transition: ease-in-out 0.6s;
+}
+
+.languages a:hover {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 8px;
+  border-radius: 5px;
 }
 
 .dropdown:hover .languages {
   display: block;
 }
 
-.user img {
+.menu img:hover {
+  color: #000000;
+  background-color: #ffffff;
+  border-radius: 50%;
+  /* transition: ease-in-out 0.5s */
+}
+
+.second {
+  margin-top: -5px;
+}
+
+.user-svg {
   height: 35px;
   width: 35px;
-  margin-bottom: 20px;
+}
+
+.user-svg:hover {
+  color: #000000;
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 4px;
 }
 
 .prime-btn button {
@@ -97,16 +148,22 @@ body {
   font-weight: bold;
 }
 
+.prime-btn button:hover {
+  box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+  background-color: #378ed6;
+}
+
 .container {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  flex: 1;
 }
 
 .container-left {
   display: flex;
   flex-direction: column;
   padding: 80px 80px;
+  /* margin: 80px 80px; */
 }
 
 .container-left h1 {
@@ -126,21 +183,32 @@ body {
   margin-top: 30px;
 }
 
+.container-left button:hover {
+  scale: 1.1;
+  transition: ease-in-out 0.5s;
+  opacity: 0.9;
+  color: grey;
+}
+
 .container-right {
   flex: 1;
   overflow: hidden;
 }
 .left-image img {
-  position: relative;
-  right: 520px;
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  object-position: top right;
+  border-radius: 10px;
+  box-shadow: 0 4px 32px 0 rgba(0, 0, 0, 0.25);
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  margin-right: 100px;
   gap: 10px;
   margin-top: 30px;
+  margin-bottom: 20px;
 }
 
 .box {
